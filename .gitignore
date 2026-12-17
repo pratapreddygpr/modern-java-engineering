@@ -1,0 +1,18 @@
+# Compiled Java files
+*.class
+
+# Build directories
+target/
+out/
+build/
+
+# IDE configuration
+.idea/
+*.iml
+.vscode/
+
+# Environment variables
+.env
+
+# Log files
+*.log
